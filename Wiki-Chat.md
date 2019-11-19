@@ -10,7 +10,37 @@
 
 <h2>Client</h2>
 
+<p>Appena avviamo il client ci verra richesto l'username, che deve essere di almeno 4 lettere</p>
+
+![Richiesta Username](https://github.com/Andrei-Gradinaru-Peano-5C/Chat-Client-Server/blob/master/RichiestaUsername.JPG)
+
+<p>Una volta Inserito un Username Valido si aprirà l'interfaccia grafica del Client, nella quale potremmo visualizzare ed 
+ inviare messaggi</p>
+
+![ClientVuoto](https://github.com/Andrei-Gradinaru-Peano-5C/Chat-Client-Server/blob/master/ClientVuoto.JPG)
+
+<p>Per inviare un messaggio basterà inserire un messaggio nell'apposito JTextField in basso e premere INVIO oppure il puslante "Send". Cosi Facendo stabiliamo una connessione con il server</p>
+
+![](https://github.com/Andrei-Gradinaru-Peano-5C/Chat-Client-Server/blob/master/ConfermaInvio.JPG)
+
+<p>Se la l'indirizzo del Server e giusto ed la nostra connessione a internet e funzionante, riceveremo una conferma dell'avvenuto spedimento del messaggio, ovvero la conferma che il pacchetto e stato ricevuto e mandato tutti gli utenti collegati fino a quel momento, ma dato l'uso del protocollo UDP non possiamo esserne certi che tutti lo abbiamo ricevuto. Se e la prima volta che ci colleghiamo al Server ci verranno anche spediti gli ultimi 10 messaggi ricevuti dal Server (Se presenti)</p>
+
+![History showcase](https://github.com/Andrei-Gradinaru-Peano-5C/Chat-Client-Server/blob/master/HsitoryShowcase.JPG)
+
 <h2>Server</h2>
+
+<p>Il Server ci permette di far comunicare tra di loro i client. Il server va sempre impostato su un Indirizzo IP ed una porta ben Nota a tutti, in modo tutti possano connettersi. Di Default la porta e impostata su 7000, ma si può cambiare con una piccola modifica la codice nella parte evidenziata:</p>
+
+![Change prot](https://github.com/Andrei-Gradinaru-Peano-5C/Chat-Client-Server/blob/master/ServerPortChange.JPG)
+
+<p>Nella console del Server possiamo osservare i messaggi ricevuti/inviati dai vari utenti, nonché altre dorme di feedback:</p>
+
+![Server feedback](https://github.com/Andrei-Gradinaru-Peano-5C/Chat-Client-Server/blob/master/ServerOutput.JPG)
+
+* 0 (Un qualsiasi numero partendo da 0) indica i numeri di utenti attualmente connessi
+* chatserver.Client@a56fsew (locazione memoria nuovo client), solo quando un nuovo utente si connette
+* Send History : 0 (Un numero da 0 a 9) indica che il numero di messaggi mandato al nuovo utente connesso, solo quando un nuovo utente si connette
+* [Username] : messagge (quando si riceve un messaggio da un client) 
 
 ***
 
